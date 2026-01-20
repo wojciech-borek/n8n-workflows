@@ -1,0 +1,5 @@
+# n8n data (credentials contain secrets)
+.n8n/
+
+# Keep projects folder structure
+!projects/.gitkeep
